@@ -33,7 +33,7 @@ Picotool is what lets PlatformIO upload code to the RP2040. Get the Picotool sou
 
 
 ### USB Drivers
-You may need specific USB drivers. The recommended way to download these is to use [Zadig](https://zadig.akeo.ie/). Plug in your RP2040 and open Zadig. Select it in the dropdown list. Choose a driver. I used WinUSB. Press `Install Driver`.
+You may need specific USB drivers. The recommended way to download these is to use [Zadig](https://zadig.akeo.ie/). Plug in your RP2040 and open Zadig. Select it in the dropdown list. Choose a driver (I used WinUSB). Press `Install Driver`.
 
 <br>
 
