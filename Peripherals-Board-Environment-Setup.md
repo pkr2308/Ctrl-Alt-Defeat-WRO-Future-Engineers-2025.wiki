@@ -1,6 +1,9 @@
 ## Tools required
 The peripherals board uses an RP2040. C++ code is written using VSCode, and compiled/uploaded using the PlatformIO extension.
 
+> [!NOTE]
+>This board was programmed using Windows 10/11. The general steps stay the same for Linux and MacOS, but the specifics might differ.
+
 You'll need the following software:
 - VSCode (other editors should work, if they support PlatformIO projects)
 - The PlatformIO extension for VSCode
